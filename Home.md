@@ -1,7 +1,7 @@
 Projeto 01 Projeto de Sorftware
 
 Grupo: Cristian de Souza Araujo RA:10436050
-       Artur Campi              RA: 
+       Artur Campi              RA:10436740 
 
 Página inicial (Home.md)
 # Rede Mais Social
