@@ -13,5 +13,5 @@ Este documento descreve os requisitos funcionais e não funcionais da Rede Mais 
 - Aprovação de afiliações
 - Recomendação de ONGs e campanhas
 - Divulgação de campanhas
-![Principais Requisitos Funcionais](940aaa92-4261-444d-a3cf-972f9045cd03.jpeg]
+![Principais Requisitos Funcionais](940aaa92-4261-444d-a3cf-972f9045cd03.jpeg)
 ➡ Veja também: [Casos de Uso](./Casos-de-Uso.md)
