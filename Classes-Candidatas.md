@@ -1,11 +1,5 @@
 
----
-
-#### 🧩 Página 3 — **Classes Candidatas**
-👉 Cola este conteúdo:
-
-```markdown
-# 🧩 Classes Candidatas
+#  Classes Candidatas
 
 ## UC002 – Solicita Afiliação
 | Classe | Descrição |
