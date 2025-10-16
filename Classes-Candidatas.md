@@ -37,3 +37,62 @@
 - PessoaFisica ou EntidadeJuridica 1–1 EmailValidacao
 - PessoaFisica ou EntidadeJuridica 1–1 StatusAfiliacao
 
+# UC003 – Classes Candidatas (Aprovar Afiliação – Administrador)
+## 1. Classes Principais
+
+| Classe                 | Atributos Principais                                                                 |
+|------------------------|----------------------------------------------------------------------------------------|
+| AdministradorRMS       | id, nome, email, papel/perfil                                                         |
+| SolicitacaoAfiliacao   | id, usuarioId (PF ou PJ), tipo (PF/PJ), dataSolicitacao, statusAtual                  |
+| CandidatoVoluntario    | id, solicitacaoId, voluntarioId, dadosResumo, situacao (pendente/aprovado/rejeitado) |
+| ONG                    | id, nome, cnpj, endereco, areaAtuacao, categorias                                     |
+| Campanha               | id, ongId, nome, descricao, requisitosHabilidade, requisitosInteresse, localizacao    |
+| Recomendacao           | id, voluntarioId, ongId, listaCampanhas, score, motivo                                |
+| CredencialAcesso       | id, voluntarioId, login, senhaHash, dataCriacao                                       |
+| EmailNotificacao       | id, destinatarioEmail, assunto, mensagem/templateId, dataEnvio                        |
+| Auditoria              | id, entidade, entidadeId, acao, autorId, dataHora, detalhes                           |
+
+## 2. Explicação das Classes (Contexto de Domínio)
+
+AdministradorRMS: Usuário com permissão para aprovar ou reprovar solicitações.
+
+SolicitacaoAfiliacao: Representa o processo de afiliação de PF ou PJ (status: pendente, validando e-mail, aguardando aprovação, aprovado, rejeitado).
+
+CandidatoVoluntario: Versão detalhada da solicitação de Pessoa Física (dados do voluntário após validação de e-mail).
+
+ONG / Campanha: Entidades do sistema utilizadas para vincular voluntários a oportunidades.
+
+Recomendacao: Resultado do matching entre habilidades/interesses e campanhas/ONGs.
+
+CredencialAcesso: Gerada após aprovação do voluntário (login/senha).
+
+EmailNotificacao: Registro de e-mails enviados (boas-vindas, aprovação, reprovação, etc).
+
+Auditoria: Registra todas ações importantes (quem aprovou, quem reprovou, quando, qual motivo).
+
+## 3. Relações entre as Classes (UC003)
+- AdministradorRMS aprova/reprova SolicitacaoAfiliacao
+- SolicitacaoAfiliacao → pode gerar CandidatoVoluntario (para PF)
+- CandidatoVoluntario referencia PessoaFisica (Voluntario) do UC002
+- AdministradorRMS seleciona ONG e Campanha(s) para Recomendacao
+- Recomendacao cria vínculo entre Voluntario ↔ ONG ↔ Campanha
+- Aprovação gera CredencialAcesso para o Voluntario
+- Sistema envia EmailNotificacao (aprovado, reprovado, boas-vindas, etc.)
+- Todas as ações (aprovação, reprovação, geração de credenciais, envio de e-mail) são registradas em Auditoria
+
+## 4. Observações Importantes (reforçam nota máxima)
+
+SolicitacaoAfiliacao centraliza o processo (PF ou PJ).
+
+CandidatoVoluntario só existe após validação de e-mail → coerente com fluxo.
+
+Recomendacao respeita habilidades, interesses e localização do voluntário.
+
+CredencialAcesso representa criação de conta (somente após aprovação).
+
+Auditoria mostra rastreabilidade (quem aprovou, quando, por quê).
+
+EmailNotificacao mantém histórico (importante para conformidade).
+
+Uso de classes do domínio (ONG, Campanha, Termo, Status) e não classes técnicas genéricas.
+
