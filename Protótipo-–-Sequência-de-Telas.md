@@ -1,9 +1,9 @@
-UC002 – Solicita Afiliação (Voluntário)
-1. Objetivo
+# UC002 – Solicita Afiliação (Voluntário)
+## 1. Objetivo
 
 Permitir que uma pessoa física (CPF) ou jurídica (CNPJ) solicite afiliação à Rede Mais Social, informando dados pessoais/organizacionais, perfil, habilidades/interesses e aceitando o termo de compromisso. Após o envio, a solicitação será validada via e-mail e aguardará aprovação.
 
-2. Tela 0 – Página Inicial
+## 2. Tela 0 – Página Inicial
 
 Elementos:
 
@@ -20,7 +20,7 @@ Links: Termos de Uso, Política de Privacidade (LGPD).
 Ação:
 Clicar em “Quero ser Voluntário” inicia UC002.
 
-3. Tela 1 – Escolha do Tipo de Afiliação
+## 3. Tela 1 – Escolha do Tipo de Afiliação
 
 Opções:
 
@@ -32,7 +32,7 @@ Ação do usuário:
 Selecionar o tipo de afiliação.
 Resultado: O sistema direciona para a tela apropriada (CPF ou CNPJ).
 
-4. Tela 2A – Iniciar Afiliação (Pessoa Física)
+## 4. Tela 2A – Iniciar Afiliação (Pessoa Física)
 
 Campos:
 
@@ -52,7 +52,7 @@ Continuar | Voltar
 Mensagens de erro:
 “Já existe solicitação com este CPF/e-mail. Contate o suporte.”
 
-5. Tela 2B – Iniciar Afiliação (Pessoa Jurídica)
+## 5. Tela 2B – Iniciar Afiliação (Pessoa Jurídica)
 
 Campos:
 
@@ -72,7 +72,7 @@ Continuar | Voltar
 Mensagens de erro:
 “Já existe solicitação com este CNPJ/e-mail. Contate o suporte.”
 
-6. Tela 3 – Identificação (Pessoa Física)
+## 6. Tela 3 – Identificação (Pessoa Física)
 
 Campos:
 
@@ -97,7 +97,7 @@ Indicador de progresso: “Etapa 2 de 6”
 Validações:
 Campos obrigatórios e formatos válidos.
 
-7. Tela 3B – Identificação (Pessoa Jurídica)
+## 7. Tela 3B – Identificação (Pessoa Jurídica)
 
 Campos da organização:
 
@@ -130,7 +130,7 @@ Indicador de progresso: “Etapa 2 de 6”
 Validações:
 Todos os campos obrigatórios e anexos devem ser preenchidos.
 
-8. Tela 4 – Perfil, Habilidades e Interesses
+## 8. Tela 4 – Perfil, Habilidades e Interesses
 
 Importante: Habilidades e interesses são seleção de listas pré-definidas pelo sistema com base nas ONGs cadastradas (não são campos de texto).
 
@@ -153,7 +153,7 @@ Indicador de progresso: “Etapa 3 de 6”
 Validações:
 Pelo menos 1 habilidade e 1 interesse selecionados.
 
-9. Tela 5 – Termo de Compromisso
+## 9. Tela 5 – Termo de Compromisso
 
 Conteúdo:
 
@@ -186,7 +186,7 @@ Recusar → Encerrar processo (situação “Bloqueado”).
 Controles:
 Voltar | Aceitar
 
-10. Tela 6 – Verifique seu E-mail
+## 10. Tela 6 – Verifique seu E-mail
 
 Mensagem:
 “Enviamos um link para validar seu e-mail. O link é válido por 24h.”
@@ -202,7 +202,7 @@ Voltar à página inicial
 Ação do usuário:
 Abrir e-mail e clicar no link de validação.
 
-11. Tela 7 – E-mail Validado / Aguardando Aprovação
+## 11. Tela 7 – E-mail Validado / Aguardando Aprovação
 
 Mensagem:
 “Seu e-mail foi validado com sucesso. Sua solicitação está aguardando aprovação pela Rede Mais Social.”
@@ -216,7 +216,7 @@ O que acontecerá após a aprovação (ex: recomendações de ONGs).
 Botão:
 Voltar à Página Inicial
 
-12. (Opcional, Diferencial) Tela 8 – Acompanhar Status da Solicitação
+## 12. (Opcional, Diferencial) Tela 8 – Acompanhar Status da Solicitação
 
 Campos:
 
@@ -236,7 +236,7 @@ Rejeitado (com motivo)
 
 Bloqueado (não aceitou termo)
 
-13. Fluxos Alternativos
+## 13. Fluxos Alternativos
 
 CPF/CNPJ já cadastrado:
 Exibir mensagem e não permitir prosseguir.
@@ -256,7 +256,7 @@ Permitir reenvio do link de validação.
 Erro no envio de e-mail:
 Exibir mensagem e opção “Tentar novamente”.
 
-14. Mensagens de Erro e Sucesso
+## 14. Mensagens de Erro e Sucesso
 
 “Preencha todos os campos obrigatórios.”
 
@@ -270,7 +270,7 @@ Exibir mensagem e opção “Tentar novamente”.
 
 “Link expirado. Reenviar?”
 
-15. Regras de Usabilidade (Conforme RNF)
+## 15. Regras de Usabilidade (Conforme RNF)
 
 Processo deve ser concluído em menos de 7 minutos.
 
@@ -284,12 +284,12 @@ Interface responsiva.
 
 ---
 
-UC003 – Aprova Afiliação (Administrador Rede Mais Social)
-1. Objetivo
+# UC003 – Aprova Afiliação (Administrador Rede Mais Social)
+## 1. Objetivo
 
 Permitir que o administrador da Rede Mais Social visualize, analise e aprove ou reprove solicitações de afiliação feitas por voluntários (Pessoa Física) ou organizações (Pessoa Jurídica). Durante a aprovação, o administrador pode consultar os dados informados, validar documentos, registrar motivos de reprovação e definir recomendações de ONGs/campanhas para o voluntário aprovado.
 
-2. Tela 1 – Login do Administrador
+## 2. Tela 1 – Login do Administrador
 
 Campos:
 
@@ -309,7 +309,7 @@ Entrar | Esqueci minha senha
 Opcional:
 Autenticação em duas etapas (2FA).
 
-3. Tela 2 – Painel de Afiliações Pendentes
+## 3. Tela 2 – Painel de Afiliações Pendentes
 
 Elementos:
 
@@ -349,7 +349,7 @@ Selecionar uma solicitação e clicar em “Ver Detalhes”.
 Fluxo alternativo:
 Se não houver pendências → exibir “Nenhuma solicitação pendente no momento”.
 
-4. Tela 3 – Detalhes do Candidato
+## 4. Tela 3 – Detalhes do Candidato
 
 Para Pessoa Física:
 
@@ -382,7 +382,7 @@ Reprovar (obrigatório informar motivo)
 Controles:
 Voltar | Aprovar | Reprovar
 
-5. Tela 4 – Recomendar ONG/Campanhas (apenas em caso de aprovação de voluntário PF)
+## 5. Tela 4 – Recomendar ONG/Campanhas (apenas em caso de aprovação de voluntário PF)
 
 Objetivo: Preparar recomendações automáticas para o voluntário based on habilidades, interesses e localização.
 
@@ -408,7 +408,7 @@ Voltar | Confirmar Recomendações
 Observação:
 Se não houver ONG compatível, permitir avançar sem recomendações e informar posteriormente.
 
-6. Tela 5 – Confirmação de Aprovação
+## 6. Tela 5 – Confirmação de Aprovação
 
 Ações automáticas do sistema:
 
@@ -428,7 +428,7 @@ Mensagem ao administrador:
 Botão:
 Voltar ao Painel
 
-7. Fluxo de Reprovação
+## 7. Fluxo de Reprovação
 
 Quando o administrador seleciona “Reprovar”:
 
@@ -447,7 +447,7 @@ Registrar auditoria.
 Mensagem ao administrador:
 “Solicitação reprovada e notificações enviadas.”
 
-8. Fluxos Alternativos
+## 8. Fluxos Alternativos
 
 | Situação                                | Ação / Resultado                                                                 |
 |-----------------------------------------|-----------------------------------------------------------------------------------|
@@ -458,7 +458,7 @@ Mensagem ao administrador:
 | Erro ao enviar e-mail                   | Exibir alerta e registrar log, permitir reenviar                                 |
 | Admin sem permissão                     | Negar acesso e redirecionar para login                                           |
 
-9. Mensagens de Erro e Sucesso
+## 9. Mensagens de Erro e Sucesso
 
 “Informe o motivo da reprovação.”
 
@@ -470,7 +470,7 @@ Mensagem ao administrador:
 
 “Erro ao enviar e-mail. Tente novamente.”
 
-10. Regras de Usabilidade (RNF)
+## 10. Regras de Usabilidade (RNF)
 
 Aprovação deve ocorrer em menos de 15 minutos.
 
