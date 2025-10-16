@@ -80,7 +80,7 @@ Auditoria: Registra todas ações importantes (quem aprovou, quem reprovou, quan
 - Sistema envia EmailNotificacao (aprovado, reprovado, boas-vindas, etc.)
 - Todas as ações (aprovação, reprovação, geração de credenciais, envio de e-mail) são registradas em Auditoria
 
-## 4. Observações Importantes
+## 4. Observações
 
 SolicitacaoAfiliacao centraliza o processo (PF ou PJ).
 
