@@ -5,20 +5,7 @@ Permitir que uma pessoa física (CPF) ou jurídica (CNPJ) solicite afiliação �
 
 ## 2. Tela 0 – Página Inicial
 
-Elementos:
-
-Apresentação da plataforma.
-
-Botões:
-
-“Quero ser Voluntário”
-
-“Sou ONG”
-
-Links: Termos de Uso, Política de Privacidade (LGPD).
-
-Ação:
-Clicar em “Quero ser Voluntário” inicia UC002.
+<img width="1024" height="1024" alt="ChatGPT Image 16 de out  de 2025, 22_17_57" src="https://github.com/user-attachments/assets/a674aee0-bd66-4b59-bfdd-a20ba8282b82" />
 
 ## 3. Tela 1 – Escolha do Tipo de Afiliação
 
