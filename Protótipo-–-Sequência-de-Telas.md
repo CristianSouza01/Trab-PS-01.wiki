@@ -19,7 +19,8 @@ Permitir que uma pessoa física (CPF) ou jurídica (CNPJ) solicite afiliação �
 
 ## 5. Tela 2B – Iniciar Afiliação (Pessoa Jurídica)
 
-<img width="1536" height="1024" alt="ChatGPT Image 16 de out  de 2025, 22_27_13" src="https://github.com/user-attachments/assets/8185ce75-5383-4408-a803-c009559a9a85" />
+<img width="1536" height="1024" alt="ChatGPT Image 16 de out  de 2025, 22_28_07" src="https://github.com/user-attachments/assets/2f11e1da-8ed6-4d55-8256-30096271087c" />
+
 
 
 ## 6. Tela 3 – Identificação (Pessoa Física)
