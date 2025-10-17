@@ -14,23 +14,8 @@ Permitir que uma pessoa física (CPF) ou jurídica (CNPJ) solicite afiliação �
 
 ## 4. Tela 2A – Iniciar Afiliação (Pessoa Física)
 
-Campos:
+<img width="1536" height="1024" alt="ChatGPT Image 16 de out  de 2025, 22_23_17" src="https://github.com/user-attachments/assets/58ab1551-d21c-47bf-b76b-ee57819b7999" />
 
-E-mail *
-
-CPF *
-
-Ações do sistema:
-
-Validar formatos.
-
-Verificar duplicidade (e-mail ou CPF já existente).
-
-Controles:
-Continuar | Voltar
-
-Mensagens de erro:
-“Já existe solicitação com este CPF/e-mail. Contate o suporte.”
 
 ## 5. Tela 2B – Iniciar Afiliação (Pessoa Jurídica)
 
