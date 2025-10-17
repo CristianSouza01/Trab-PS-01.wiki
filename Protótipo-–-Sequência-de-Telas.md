@@ -9,15 +9,8 @@ Permitir que uma pessoa física (CPF) ou jurídica (CNPJ) solicite afiliação �
 
 ## 3. Tela 1 – Escolha do Tipo de Afiliação
 
-Opções:
+<img width="1536" height="1024" alt="ChatGPT Image 16 de out  de 2025, 22_20_54" src="https://github.com/user-attachments/assets/4c889d56-6d83-4b2a-a59e-ad726fbe5c46" />
 
-Pessoa Física (CPF)
-
-Pessoa Jurídica (CNPJ)
-
-Ação do usuário:
-Selecionar o tipo de afiliação.
-Resultado: O sistema direciona para a tela apropriada (CPF ou CNPJ).
 
 ## 4. Tela 2A – Iniciar Afiliação (Pessoa Física)
 
