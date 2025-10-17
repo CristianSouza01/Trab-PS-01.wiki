@@ -25,28 +25,8 @@ Permitir que uma pessoa física (CPF) ou jurídica (CNPJ) solicite afiliação �
 
 ## 6. Tela 3 – Identificação (Pessoa Física)
 
-Campos:
+<img width="1024" height="1024" alt="bde5d0f2-192a-4c09-966f-1c8a8df10565" src="https://github.com/user-attachments/assets/219d03e3-df22-4163-92c2-3a84a0c75d85" />
 
-Nome completo *
-
-Sexo
-
-Data de nascimento *
-
-Nacionalidade *
-
-Endereço residencial completo *
-
-Endereço comercial (opcional)
-
-Profissão
-
-Controles:
-Voltar | Próximo
-Indicador de progresso: “Etapa 2 de 6”
-
-Validações:
-Campos obrigatórios e formatos válidos.
 
 ## 7. Tela 3B – Identificação (Pessoa Jurídica)
 
