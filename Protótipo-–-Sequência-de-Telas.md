@@ -40,6 +40,7 @@ Permitir que uma pessoa física (CPF) ou jurídica (CNPJ) solicite afiliação �
 
 ## 9. Tela 5 – Termo de Compromisso
 
+<img width="1024" height="1536" alt="ChatGPT Image 17 de out  de 2025, 22_14_53" src="https://github.com/user-attachments/assets/bbcb61c3-4875-4b26-b6e8-5185fd75b438" />
 
 
 ## 10. Tela 6 – Verifique seu E-mail
