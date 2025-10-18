@@ -30,36 +30,8 @@ Permitir que uma pessoa física (CPF) ou jurídica (CNPJ) solicite afiliação �
 
 ## 7. Tela 3B – Identificação (Pessoa Jurídica)
 
-Campos da organização:
+<img width="1024" height="1536" alt="ChatGPT Image 17 de out  de 2025, 21_55_36" src="https://github.com/user-attachments/assets/734fe724-bc75-4672-b378-7bf4d73ca632" />
 
-Razão Social *
-
-Nome Fantasia (opcional)
-
-Endereço completo *
-
-Área de atuação / Categoria *
-
-Representante Legal:
-
-Nome completo *
-
-E-mail *
-
-Documento do representante (CPF/RG) *
-
-Upload obrigatório (conforme regras RN4/RN5):
-
-Certidão negativa de probidade administrativa *
-
-Certidão de inelegibilidade *
-
-Controles:
-Voltar | Próximo
-Indicador de progresso: “Etapa 2 de 6”
-
-Validações:
-Todos os campos obrigatórios e anexos devem ser preenchidos.
 
 ## 8. Tela 4 – Perfil, Habilidades e Interesses
 
