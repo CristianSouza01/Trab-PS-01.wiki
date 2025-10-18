@@ -35,75 +35,17 @@ Permitir que uma pessoa física (CPF) ou jurídica (CNPJ) solicite afiliação �
 
 ## 8. Tela 4 – Perfil, Habilidades e Interesses
 
-Importante: Habilidades e interesses são seleção de listas pré-definidas pelo sistema com base nas ONGs cadastradas (não são campos de texto).
+<img width="1024" height="1536" alt="ChatGPT Image 17 de out  de 2025, 21_59_09" src="https://github.com/user-attachments/assets/15b57b21-7bb9-49b1-9179-d46344f24474" />
 
-Campos:
-
-Habilidades (multi-seleção) + nível (iniciante/intermediário/avançado)
-
-Interesses / áreas de atuação (multi-seleção)
-
-Disponibilidade (dias da semana + períodos)
-
-Localização de atuação (cidade/CEP)
-
-Raio de deslocamento (ex: até 10 km ou remoto)
-
-Controles:
-Voltar | Próximo
-Indicador de progresso: “Etapa 3 de 6”
-
-Validações:
-Pelo menos 1 habilidade e 1 interesse selecionados.
 
 ## 9. Tela 5 – Termo de Compromisso
 
-Conteúdo:
 
-Exibição do termo completo (versão atual).
-
-Lista de itens do termo (obrigações do voluntário), com marcações individuais:
-
- Cumprir horários acordados.
-
- Agir com ética e respeito.
-
- Manter confidencialidade das informações.
-
-(Outros itens conforme regras do sistema.)
-
-Aceite final:
-
-Checkbox: “Declaro que li e aceito todos os itens acima.”
-
-LGPD separada:
-
-Checkbox: “Autorizo o uso dos meus dados conforme a Política de Privacidade.”
-
-Ações:
-
-Aceitar → Prossegue.
-
-Recusar → Encerrar processo (situação “Bloqueado”).
-
-Controles:
-Voltar | Aceitar
 
 ## 10. Tela 6 – Verifique seu E-mail
 
-Mensagem:
-“Enviamos um link para validar seu e-mail. O link é válido por 24h.”
+<img width="1024" height="1536" alt="ChatGPT Image 17 de out  de 2025, 22_12_41" src="https://github.com/user-attachments/assets/2e279915-7a8f-4943-8780-b6805f1db8f6" />
 
-Botões:
-
-Reenviar link (disponível após 60s)
-
-Alterar e-mail
-
-Voltar à página inicial
-
-Ação do usuário:
-Abrir e-mail e clicar no link de validação.
 
 ## 11. Tela 7 – E-mail Validado / Aguardando Aprovação
 
