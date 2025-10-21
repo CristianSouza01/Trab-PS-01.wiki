@@ -55,23 +55,8 @@ Permitir que uma pessoa física (CPF) ou jurídica (CNPJ) solicite afiliação �
 
 ## 12. (Opcional, Diferencial) Tela 8 – Acompanhar Status da Solicitação
 
-Campos:
+<img width="1024" height="1024" alt="ChatGPT Image 21 de out  de 2025, 19_52_05" src="https://github.com/user-attachments/assets/5bbf6021-7a81-4d75-bf41-2dd22d52a703" />
 
-E-mail ou CPF/CNPJ
-
-Código de acompanhamento (opcional)
-
-Possíveis status:
-
-Aguardando validação de e-mail
-
-Aguardando aprovação
-
-Aprovado
-
-Rejeitado (com motivo)
-
-Bloqueado (não aceitou termo)
 
 ## 13. Fluxos Alternativos
 
