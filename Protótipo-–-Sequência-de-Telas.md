@@ -50,17 +50,8 @@ Permitir que uma pessoa física (CPF) ou jurídica (CNPJ) solicite afiliação �
 
 ## 11. Tela 7 – E-mail Validado / Aguardando Aprovação
 
-Mensagem:
-“Seu e-mail foi validado com sucesso. Sua solicitação está aguardando aprovação pela Rede Mais Social.”
+<img width="1536" height="1024" alt="cd6a56c5-f70b-4baa-8fb4-f6a540bf44f8" src="https://github.com/user-attachments/assets/1eaf94de-2598-4298-8c7f-df150770166f" />
 
-Informações adicionais:
-
-Prazo estimado de análise.
-
-O que acontecerá após a aprovação (ex: recomendações de ONGs).
-
-Botão:
-Voltar à Página Inicial
 
 ## 12. (Opcional, Diferencial) Tela 8 – Acompanhar Status da Solicitação
 
