@@ -123,36 +123,8 @@ Permitir que o administrador da Rede Mais Social visualize, analise e aprove ou 
 
 ## 4. Tela 3 – Detalhes do Candidato
 
-Para Pessoa Física:
+<img width="1024" height="1024" alt="ChatGPT Image 21 de out  de 2025, 20_22_37" src="https://github.com/user-attachments/assets/5f175560-869c-4d8f-b9d7-82c11aa3101c" />
 
-Dados pessoais.
-
-Perfil (disponibilidade, localização).
-
-Habilidades (listas selecionadas).
-
-Interesses.
-
-Histórico de eventos (ex: data do envio, data da validação de e-mail).
-
-Para Pessoa Jurídica:
-
-Dados da ONG (Razão Social, CNPJ, área de atuação).
-
-Representante legal.
-
-Certidões enviadas (com opção de visualizar documento).
-
-Anexos/documentos.
-
-Ações do administrador:
-
-Aprovar
-
-Reprovar (obrigatório informar motivo)
-
-Controles:
-Voltar | Aprovar | Reprovar
 
 ## 5. Tela 4 – Recomendar ONG/Campanhas (apenas em caso de aprovação de voluntário PF)
 
