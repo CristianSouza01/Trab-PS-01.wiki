@@ -113,23 +113,8 @@ Permitir que o administrador da Rede Mais Social visualize, analise e aprove ou 
 
 ## 2. Tela 1 – Login do Administrador
 
-Campos:
+<img width="1024" height="1024" alt="ChatGPT Image 21 de out  de 2025, 20_04_26" src="https://github.com/user-attachments/assets/fa8d480f-6f52-489e-88c5-c2ef310f6836" />
 
-E-mail
-
-Senha
-
-Ações do sistema:
-
-Validar credenciais.
-
-Verificar permissões de administrador.
-
-Controles:
-Entrar | Esqueci minha senha
-
-Opcional:
-Autenticação em duas etapas (2FA).
 
 ## 3. Tela 2 – Painel de Afiliações Pendentes
 
