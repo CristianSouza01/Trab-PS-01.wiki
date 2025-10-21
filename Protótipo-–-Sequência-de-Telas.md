@@ -118,24 +118,8 @@ Permitir que o administrador da Rede Mais Social visualize, analise e aprove ou 
 
 ## 3. Tela 2 – Painel de Afiliações Pendentes
 
-Elementos:
+<img width="1024" height="1536" alt="ChatGPT Image 21 de out  de 2025, 20_17_48" src="https://github.com/user-attachments/assets/ed5cca57-0692-4ee6-8c76-d19122409985" />
 
-Lista de solicitações pendentes com colunas:
-
-Nome / ONG
-
-Data da solicitação
-
-Situação (pendente, validado e-mail, etc.)
-
-Habilidades/interesses (opcional)
-
-Localização
-
-Busca por nome, CPF ou CNPJ.
-
-Fluxo alternativo:
-Se não houver pendências → exibir “Nenhuma solicitação pendente no momento”.
 
 ## 4. Tela 3 – Detalhes do Candidato
 
