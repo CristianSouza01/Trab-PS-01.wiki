@@ -124,34 +124,15 @@ Lista de solicitações pendentes com colunas:
 
 Nome / ONG
 
-Tipo (PF ou PJ)
-
 Data da solicitação
 
 Situação (pendente, validado e-mail, etc.)
-
-Ações (Ver Detalhes)
-
-Filtros:
-
-Tipo (PF/PJ)
-
-Data
-
-Situação
 
 Habilidades/interesses (opcional)
 
 Localização
 
-Recursos:
-
 Busca por nome, CPF ou CNPJ.
-
-Paginação.
-
-Ação do usuário:
-Selecionar uma solicitação e clicar em “Ver Detalhes”.
 
 Fluxo alternativo:
 Se não houver pendências → exibir “Nenhuma solicitação pendente no momento”.
