@@ -16,5 +16,4 @@ Facilitar a **afiliação e conexão entre pessoas e entidades** que desejam aju
 ##  Estrutura da Wiki
 - [[Protótipo – Sequência de Telas]]
 - [[Classes Candidatas]]
-- [[Requisitos Não Funcionais]]
 - [[Autores e Referências]]
