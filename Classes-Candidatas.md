@@ -1,56 +1,48 @@
 # UC002 – Classes Candidatas (Solicita Afiliação – Voluntário)
 ## 1. Classes Principais
 
-| Classe                       | Atributos Principais                                                                                                 |
-|-----------------------------|------------------------------------------------------------------------------------------------------------------------|
-| PessoaFisica (Voluntario)   | id, nomeCompleto, cpf, dataNascimento, nacionalidade, enderecoResidencial, enderecoComercial, profissao             |
-| EntidadeJuridica            | id, razaoSocial, nomeFantasia, cnpj, endereco, areaAtuacao                                                           |
-| RepresentanteLegal          | id, nome, email, documentoIdentificacao, cargo                                                                        |
-| CertidaoDocumento           | id, tipoCertidao (probidade, inelegibilidade), urlArquivo, dataEmissao, dataValidade, entidadeJuridicaId            |
-| Perfil                      | id, pessoaFisicaId, disponibilidade, localizacaoAtuacao, raioDeslocamento                                            |
-| Habilidade                  | id, nome, descricao                                                                                                   |
-| HabilidadeVoluntario        | id, voluntarioId, habilidadeId, nivel (iniciante/intermediario/avançado)                                             |
-| Interesse                   | id, nome                                                                                                              |
-| InteresseVoluntario         | id, voluntarioId, interesseId                                                                                         |
-| Disponibilidade             | id, voluntarioId, diaSemana, periodo (manhã/tarde/noite)                                                             |
-| TermoCompromisso            | id, versao, dataPublicacao, descricaoGeral                                                                            |
-| ItemTermoCompromisso        | id, termoId, descricaoItem, ordem                                                                                     |
-| AceiteTermo                 | id, voluntarioId, termoId, dataAceite                                                                                 |
-| AceiteItemTermo            | id, aceiteTermoId, itemTermoId, aceito (bool)                                                                         |
-| EmailValidacao              | id, voluntarioId, email, token, dataEnvio, dataValidacao, expiracao                                                  |
-| StatusAfiliacao             | id, voluntarioId ou entidadeJuridicaId, status (pendente, validandoEmail, aguardandoAprovacao, aprovado, rejeitado, bloqueado), dataStatus |
-| EventoAfiliacao             | id, usuarioId, tipoEvento, descricao, dataHora                                                                       |
+| Classe               | Responsabilidade                                                  | Atributos principais |
+|----------------------|-------------------------------------------------------------------|----------------------|
+| Voluntario           | Pessoa física que solicita afiliação                              | id, nomeCompleto, cpf, email, enderecoResidencial, enderecoComercial, dataNascimento, nacionalidade, profissao |
+| Perfil               | Preferências e alcance do voluntário                              | id, voluntarioId, disponibilidade, localizacaoAtuacao, raioDeslocamento |
+| Disponibilidade      | Dias/turnos disponíveis                                           | id, voluntarioId, diaSemana, periodo |
+| Habilidade           | Catálogo de habilidades                                           | id, nome, descricao |
+| VoluntarioHabilidade | Junção voluntário x habilidade + nível                            | id, voluntarioId, habilidadeId, nivel {iniciante, intermediario, avancado} |
+| Interesse            | Catálogo de interesses/áreas                                      | id, nome |
+| VoluntarioInteresse  | Junção voluntário x interesse                                     | id, voluntarioId, interesseId |
+| TermoCompromisso     | Versão vigente do termo                                           | id, versao, dataPublicacao, descricaoGeral |
+| AceiteTermo          | Aceite do termo pelo voluntário                                   | id, voluntarioId, termoId, dataAceite |
+| ValidacaoEmail       | Controle de validação por e-mail                                  | id, solicitacaoId, email, token, dataEnvio, dataValidacao, expiracao |
+| SolicitacaoAfiliacao | Processo de solicitação (PF)                                      | id, voluntarioId, dataEnvio, status {pendente, validandoEmail, aguardandoAprovacao, aprovado, rejeitado, bloqueado} |
+
 
 
 ## 2. Relações entre as classes (UC002)
 
-- PessoaFisica 1–1 Perfil
-- PessoaFisica 1–N HabilidadeVoluntario → (Habilidade)
-- PessoaFisica 1–N InteresseVoluntario → (Interesse)
-- PessoaFisica 1–N Disponibilidade
-- PessoaFisica 1–N EventoAfiliacao
-- EntidadeJuridica 1–N CertidaoDocumento
-- EntidadeJuridica 1–1 RepresentanteLegal
-- TermoCompromisso 1–N ItemTermoCompromisso
-- Voluntario/PessoaFisica 1–1 AceiteTermo (para uma versão do termo)
-- AceiteTermo 1–N AceiteItemTermo (1 por item do termo)
-- PessoaFisica ou EntidadeJuridica 1–1 EmailValidacao
-- PessoaFisica ou EntidadeJuridica 1–1 StatusAfiliacao
+- Voluntario 1–1 Perfil
+- Voluntario 1–N Disponibilidade
+- Voluntario N–N Habilidade (via VoluntarioHabilidade)
+- Voluntario N–N Interesse (via VoluntarioInteresse)
+- Voluntario 1–N SolicitacaoAfiliacao
+- Voluntario 1–1 AceiteTermo (para a versão vigente do termo)
+- SolicitacaoAfiliacao 1–1 ValidacaoEmail
+
 
 # UC003 – Classes Candidatas (Aprovar Afiliação – Administrador)
 ## 1. Classes Principais
 
-| Classe                 | Atributos Principais                                                                 |
-|------------------------|----------------------------------------------------------------------------------------|
-| AdministradorRMS       | id, nome, email, papel/perfil                                                         |
-| SolicitacaoAfiliacao   | id, usuarioId (PF ou PJ), tipo (PF/PJ), dataSolicitacao, statusAtual                  |
-| CandidatoVoluntario    | id, solicitacaoId, voluntarioId, dadosResumo, situacao (pendente/aprovado/rejeitado) |
-| ONG                    | id, nome, cnpj, endereco, areaAtuacao, categorias                                     |
-| Campanha               | id, ongId, nome, descricao, requisitosHabilidade, requisitosInteresse, localizacao    |
-| Recomendacao           | id, voluntarioId, ongId, listaCampanhas, score, motivo                                |
-| CredencialAcesso       | id, voluntarioId, login, senhaHash, dataCriacao                                       |
-| EmailNotificacao       | id, destinatarioEmail, assunto, mensagem/templateId, dataEnvio                        |
-| Auditoria              | id, entidade, entidadeId, acao, autorId, dataHora, detalhes                           |
+| Classe               | Responsabilidade                                                  | Atributos principais |
+|----------------------|-------------------------------------------------------------------|----------------------|
+| Administrador        | Usuário com permissão para aprovar/reprovar                       | id, nome, email, papel |
+| ONG                  | Organização parceira                                              | id, razaoSocial, cnpj, endereco, areaAtuacao |
+| RepresentanteLegal   | Responsável pela ONG                                              | id, ongId, nome, email, documentoIdentificacao, cargo |
+| CertidaoDocumento    | Certidões da ONG                                                  | id, ongId, tipoCertidao {probidade, inelegibilidade}, urlArquivo, dataEmissao, dataValidade |
+| Campanha             | Oportunidade vinculada à ONG                                      | id, ongId, nome, descricao, local, dataInicio, dataFim |
+| SolicitacaoAfiliacao | Solicitação (PF ou PJ) a ser analisada pelo Administrador         | id, voluntarioId?, ongId?, dataEnvio, status {pendente, aguardandoAprovacao, aprovado, rejeitado, bloqueado} |
+| Recomendacao         | Resultado do matching para o voluntário                           | id, voluntarioId, ongId, campanhaId?, dataGeracao, relevancia, observacao |
+| CredencialAcesso     | Credencial criada após aprovação                                  | id, voluntarioId, login, senhaHash, dataCriacao |
+| NotificacaoEmail     | Log de e-mails enviados                                           | id, referenciaId, tipo {validacao, aprovacao, rejeicao, boasVindas}, dataEnvio, statusEnvio |
+| Auditoria            | Registro de ações administrativas                                 | id, adminId, acao, alvo, dataHora, detalhe |
 
 ## 2. Explicação das Classes (Contexto de Domínio)
 
@@ -71,14 +63,15 @@ EmailNotificacao: Registro de e-mails enviados (boas-vindas, aprovação, reprov
 Auditoria: Registra todas ações importantes (quem aprovou, quem reprovou, quando, qual motivo).
 
 ## 3. Relações entre as Classes (UC003)
-- AdministradorRMS aprova/reprova SolicitacaoAfiliacao
-- SolicitacaoAfiliacao → pode gerar CandidatoVoluntario (para PF)
-- CandidatoVoluntario referencia PessoaFisica (Voluntario) do UC002
-- AdministradorRMS seleciona ONG e Campanha(s) para Recomendacao
-- Recomendacao cria vínculo entre Voluntario ↔ ONG ↔ Campanha
-- Aprovação gera CredencialAcesso para o Voluntario
-- Sistema envia EmailNotificacao (aprovado, reprovado, boas-vindas, etc.)
-- Todas as ações (aprovação, reprovação, geração de credenciais, envio de e-mail) são registradas em Auditoria
+- Administrador 1–N SolicitacaoAfiliacao (analisa/aprova/reprova)
+- Administrador 1–N Recomendacao (gera)
+- ONG 1–1 RepresentanteLegal
+- ONG 1–N CertidaoDocumento
+- ONG 1–N Campanha
+- Recomendacao N–1 Voluntario, 1–1 ONG, 0..1 Campanha
+- Aprovacao de SolicitacaoAfiliacao → 1–1 CredencialAcesso para o Voluntario
+- Eventos de status (validacao/aprovacao/rejeicao) → 1–N NotificacaoEmail
+- Toda acao administrativa → 1–N Auditoria
 
 ## 4. Observações
 
