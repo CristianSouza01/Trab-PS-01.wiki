@@ -7,4 +7,4 @@
 
 
 ## Disciplina
-Projeto de Software – Especificação de Requisitos e Protótipo
+Projeto de Software
