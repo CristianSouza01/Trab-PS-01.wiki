@@ -1,11 +1,10 @@
 #  Autores e Referências
 
 ## Autores
-- **Cris Souza**
+- **Cristian Souza**
+- **Artur Campi**
 
-## Documentos Base
-- *TemasProjeto.pdf*
-- *Projeto - Especificação de Requisitos de Software.pdf*
+
 
 ## Disciplina
-Engenharia de Software – Especificação de Requisitos e Protótipo
+Projeto de Software – Especificação de Requisitos e Protótipo
