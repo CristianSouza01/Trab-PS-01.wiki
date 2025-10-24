@@ -9,11 +9,11 @@ Cada caso de uso possui:
 
 ---
 
-## 🧩 UC002 – Solicita Afiliação (Voluntário)
+##  UC002 – Solicita Afiliação (Voluntário)
 
 Este caso de uso descreve o processo em que um voluntário (pessoa física ou jurídica) realiza a solicitação de afiliação à Rede Mais Social, preenchendo seus dados e aceitando o termo de compromisso.  
 
-### 🔄 Diagrama de Sequência  
+###  Diagrama de Sequência  
 Representa o fluxo de ações entre o **Voluntário**, a **Interface de Afiliação** e os serviços responsáveis pelo registro, validação de e-mail e aceite de termo.
 
 ![Diagrama de Sequência UC002 – Cristian Souza](URL_IMAGEM_SEQUENCIA_UC002)
