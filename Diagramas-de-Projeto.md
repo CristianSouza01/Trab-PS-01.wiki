@@ -1,12 +1,7 @@
 # Diagramas de Projeto – Rede Mais Social
 
 Esta seção apresenta os **Diagramas de Projeto** elaborados a partir dos casos de uso **UC002 (Solicita Afiliação)** e **UC003 (Aprova Afiliação)**.  
-Os diagramas foram **desenhados manualmente**, representando de forma clara as interações e estruturas de classes que compõem o sistema **Rede Mais Social**.  
-
-Cada caso de uso possui:
-- Um **Diagrama de Sequência**, mostrando o fluxo de mensagens e interações entre os atores e os componentes do sistema.  
-- Um **Diagrama de Classes de Projeto**, evidenciando a estrutura técnica das classes responsáveis por implementar o cenário.
-
+  
 ---
 
 ##  UC002 – Solicita Afiliação (Voluntário)
@@ -47,15 +42,8 @@ Apresenta as classes técnicas envolvidas na análise e aprovação da solicita�
 
 ---
 
-###  Considerações Finais
 
-Os diagramas de projeto apresentados acima complementam o **modelo de domínio** e os **protótipos de interface**, demonstrando como o sistema será implementado tecnicamente, de forma modular e organizada.
 
-Esses modelos permitem compreender a **lógica de interação** e a **estrutura de classes** que dão suporte aos fluxos principais do sistema **Rede Mais Social**.
-
----
-
-**Disciplina:** Projeto de Software  
-**Professora:** *(adicione o nome da professora, se desejar)*  
+**Disciplina:** Projeto de Software   
 **Autores:** Cristian Souza e Artur Campi  
-**Projeto:** Rede Mais Social  
+
