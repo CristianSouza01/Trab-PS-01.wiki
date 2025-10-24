@@ -9,9 +9,8 @@ Abaixo estão todas as seções do projeto **Rede Mais Social**, com links diret
 
 ---
 
-### 📘 Documentação do Projeto
+###  Documentação do Projeto
 - [Home – Descrição do Projeto](./Home)
-- [Autores e Referências](./Autores-e-Referências)
 
 ---
 
