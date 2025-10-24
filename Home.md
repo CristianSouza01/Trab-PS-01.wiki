@@ -1,19 +1,38 @@
-Cristian de Souza Araujo RA: 10436050
-Artur Campi RA: 10436740
 
 
 
-# Rede Mais Social
-> Projeto de Especificação de Requisitos e Protótipo – Engenharia de Software  
 
-##  Descrição do Projeto
-A **Rede Mais Social** é uma plataforma digital que conecta **voluntários**, **ONGs** e **beneficiários**, permitindo a afiliação, recomendação e divulgação de campanhas sociais.  
-O objetivo é simplificar o processo de **afiliação de voluntários e ONGs**, promovendo o engajamento social através da tecnologia.
 
-##  Objetivo
-Facilitar a **afiliação e conexão entre pessoas e entidades** que desejam ajudar e aquelas que precisam de ajuda, de forma segura, rápida e validada digitalmente.
+## 🧭 Estrutura da Wiki
 
-##  Estrutura da Wiki
-- [[Protótipo – Sequência de Telas]]
-- [[Classes Candidatas]]
-- [[Autores e Referências]]
+Abaixo estão todas as seções do projeto **Rede Mais Social**, com links diretos para cada parte da documentação:
+
+---
+
+### 📘 Documentação do Projeto
+- [Home – Descrição do Projeto](./Home)
+- [Autores e Referências](./Autores-e-Referências)
+
+---
+
+### 🧩 Modelagem de Classes
+- [Classes Candidatas](./Classes-Candidatas)
+- [Diagrama de Classe de Domínio](./Diagrama-Classe-de-Domínio)
+- [Diagramas de Projeto (UC002 e UC003)](./Diagramas-de-Projeto)
+
+---
+
+### 💻 Protótipos de Interface
+- [Protótipo – Sequência de Telas (UC002 – Solicita Afiliação)](./Protótipo-–-Sequência-de-Telas)
+
+---
+
+### 📄 Entrega e Organização
+- Todos os diagramas e protótipos estão integrados ao projeto **Rede Mais Social**.  
+- Cada item foi desenvolvido por Cristian Souza e Artur Campi, conforme os casos de uso UC002 e UC003.
+
+---
+
+**Disciplina:** Projeto de Software  
+**Autores:** Cristian Souza e Artur Campi  
+
