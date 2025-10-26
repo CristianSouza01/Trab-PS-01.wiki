@@ -26,7 +26,8 @@ Representa o fluxo de interações entre o **Voluntário**, a **Interface de Afi
 
 Apresenta a estrutura técnica do sistema durante o processo de solicitação, incluindo as classes de controle, serviço e domínio responsáveis pela persistência e validação das informações do voluntário.
 
-![2212d5e5-ef34-4623-9b7c-73af4b3a1a76](https://github.com/user-attachments/assets/0d2468a0-e748-43f7-a6ff-7a89768c02c4)
+![5a156701-f2f5-4b06-8608-76efcdf8a5b7](https://github.com/user-attachments/assets/f840c39a-fde8-46e3-9731-04133115f76e)
+
 
 
 **Autor:** *Artur Campi*  
@@ -53,7 +54,8 @@ Mostra o fluxo de comunicação entre o **Administrador**, a **Interface de Admi
 
 Apresenta as classes que implementam as funções de aprovação, geração de credenciais e envio de notificações. Mostra como as camadas de controle e serviço interagem no fluxo de aprovação.
 
-![b972c349-7f68-4159-953e-4a62a97305cb](https://github.com/user-attachments/assets/9bb4431b-360f-4ca5-bb0e-2ff4ff0da7a1)
+![99a2eb8d-8e83-4b72-aa16-6c330664ea37](https://github.com/user-attachments/assets/edc7b173-d4ba-4cd7-b8c1-eb82f8385779)
+
 
 
 **Autor:** *Artur Campi*  
