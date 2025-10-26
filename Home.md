@@ -29,5 +29,6 @@ Abaixo estão todas as seções do projeto **Rede Mais Social**, com links diret
 
 
 **Disciplina:** Projeto de Software  
-**Autores:** Cristian Souza e Artur Campi  
+**Autores:** Cristian Souza - RA: 10436050
+Artur Campi - RA: 10436740
 
