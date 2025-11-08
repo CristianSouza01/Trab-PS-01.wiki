@@ -13,7 +13,8 @@ Este caso de uso descreve o processo em que um voluntário realiza a solicitaç�
 Representa o fluxo de interações entre o **Voluntário**, a **Interface de Afiliação**, e os **Serviços do Sistema** responsáveis pelo envio de dados, validação e confirmação por e-mail.
 
 
-![Imagem do WhatsApp de 2025-11-08 à(s) 01 09 27_ec57e47c](https://github.com/user-attachments/assets/e056510c-fd78-4dac-93e8-df871bb74f6f)
+![cris](https://github.com/user-attachments/assets/4bf19e2a-b287-4a1f-bfcd-ae52f3af0942)
+
 
 
 
@@ -43,11 +44,12 @@ Este caso de uso descreve o processo de análise e aprovação de solicitações
 ###  Diagrama de Sequência  
 Mostra o fluxo de comunicação entre o **Administrador**, a **Interface de Administração** e os **Serviços do Sistema**, incluindo as etapas de verificação, aprovação e notificação de credenciais.
 
-![Digitalização em 7 de nov  de 2025, 21_00_10_page-0001](https://github.com/user-attachments/assets/092c3d6a-d803-48c9-8d52-f90cd502c98a)
+![Imagem do WhatsApp de 2025-11-08 à(s) 00 35 22_ee955c52](https://github.com/user-attachments/assets/0c3fa9f3-c857-4e7e-bcc3-10c19a9ee12d)
 
 
 
-**Autor:** *Cristian Souza*  
+
+**Autor:** *Artur Campi*  
 **Responsável pelo Diagrama de Sequência (UC003 – Aprovar Afiliação)*
 
 ---
