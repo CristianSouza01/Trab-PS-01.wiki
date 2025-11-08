@@ -13,7 +13,8 @@ Este caso de uso descreve o processo em que um voluntário realiza a solicitaç�
 Representa o fluxo de interações entre o **Voluntário**, a **Interface de Afiliação**, e os **Serviços do Sistema** responsáveis pelo envio de dados, validação e confirmação por e-mail.
 
 
-![Digitalização em 7 de nov  de 2025, 20_59_31_page-0001](https://github.com/user-attachments/assets/324da613-17b1-4153-a440-97649648df2c)
+![Imagem do WhatsApp de 2025-11-08 à(s) 01 09 27_ec57e47c](https://github.com/user-attachments/assets/e056510c-fd78-4dac-93e8-df871bb74f6f)
+
 
 
 
