@@ -12,8 +12,8 @@ Este caso de uso descreve o processo em que um voluntário realiza a solicitaç�
 ###  Diagrama de Sequência  
 Representa o fluxo de interações entre o **Voluntário**, a **Interface de Afiliação**, e os **Serviços do Sistema** responsáveis pelo envio de dados, validação e confirmação por e-mail.
 
-![2212d5e5-ef34-4623-9b7c-73af4b3a1a76](https://github.com/user-attachments/assets/32c8b47c-da42-4e0c-89bf-bef3d31c28a1)
 
+![Digitalização em 7 de nov  de 2025, 20_59_31_page-0001](https://github.com/user-attachments/assets/324da613-17b1-4153-a440-97649648df2c)
 
 
 
@@ -42,7 +42,8 @@ Este caso de uso descreve o processo de análise e aprovação de solicitações
 ###  Diagrama de Sequência  
 Mostra o fluxo de comunicação entre o **Administrador**, a **Interface de Administração** e os **Serviços do Sistema**, incluindo as etapas de verificação, aprovação e notificação de credenciais.
 
-![b972c349-7f68-4159-953e-4a62a97305cb](https://github.com/user-attachments/assets/d882b8f6-a465-43f0-bdd9-39cb542ff17c)
+![Digitalização em 7 de nov  de 2025, 21_00_10_page-0001](https://github.com/user-attachments/assets/092c3d6a-d803-48c9-8d52-f90cd502c98a)
+
 
 
 **Autor:** *Cristian Souza*  
