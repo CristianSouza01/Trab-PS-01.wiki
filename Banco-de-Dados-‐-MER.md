@@ -2,6 +2,7 @@
 
 ##  **Modelo Entidade-Relacionamento (MER)**
 
+![print](https://github.com/user-attachments/assets/898edc49-f95f-4132-8c85-e7945a04f97e)
 
 
 
