@@ -1,13 +1,13 @@
 
 
-## 🧩 **Modelo Entidade-Relacionamento (MER)**
+##  **Modelo Entidade-Relacionamento (MER)**
 
 
 
 
 ##  **Script SQL**
 
--- Banco de Dados - Rede Mais Social
+
 
 CREATE TABLE voluntario (
     id SERIAL PRIMARY KEY,
